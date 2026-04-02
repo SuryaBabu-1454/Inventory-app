@@ -9,6 +9,7 @@ export function ProductImage({ src = '', name = '', category = '', className = '
       list.push(trimmedSrc)
     }
     list.push(...buildAutoProductImageCandidates(name, category))
+    list.push('/product-placeholder.svg')
     return list
   }, [src, name, category])
 
@@ -21,6 +22,8 @@ export function ProductImage({ src = '', name = '', category = '', className = '
       src={candidates[index] || candidates[candidates.length - 1]}
       alt={alt || name || 'Product image'}
       className={className}
+      referrerPolicy="no-referrer"
+      loading="lazy"
       onError={() => {
         setState((current) => {
           const currentIndex = current.key === sourceKey ? current.index : 0

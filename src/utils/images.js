@@ -51,11 +51,13 @@ function buildModelQueries(productName, category = '') {
 
 function buildProviderUrls(query) {
   const unsplashQuery = encodeURIComponent(query)
+  const seed = encodeURIComponent(query.replace(/\s+/g, '-'))
 
   return [
     `https://source.unsplash.com/800x600/?${unsplashQuery}`,
     `https://source.unsplash.com/800x600/?${unsplashQuery},product`,
     `https://source.unsplash.com/800x600/?${unsplashQuery},electronics`,
+    `https://picsum.photos/seed/${seed}/800/600`,
   ]
 }
 
@@ -66,5 +68,5 @@ export function buildAutoProductImageCandidates(productName, category = '') {
 
 export function buildAutoProductImageUrl(productName, category = '') {
   const candidates = buildAutoProductImageCandidates(productName, category)
-  return candidates[0] || 'https://source.unsplash.com/800x600/?product'
+  return candidates[0] || '/product-placeholder.svg'
 }
