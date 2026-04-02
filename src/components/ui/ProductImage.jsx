@@ -12,7 +12,9 @@ export function ProductImage({ src = '', name = '', category = '', className = '
     return list
   }, [src, name, category])
 
-  const [index, setIndex] = useState(0)
+  const [state, setState] = useState({ key: '', index: 0 })
+  const sourceKey = candidates.join('|')
+  const index = state.key === sourceKey ? state.index : 0
 
   return (
     <img
@@ -20,11 +22,12 @@ export function ProductImage({ src = '', name = '', category = '', className = '
       alt={alt || name || 'Product image'}
       className={className}
       onError={() => {
-        setIndex((current) => {
-          if (current >= candidates.length - 1) {
-            return current
+        setState((current) => {
+          const currentIndex = current.key === sourceKey ? current.index : 0
+          if (currentIndex >= candidates.length - 1) {
+            return { key: sourceKey, index: currentIndex }
           }
-          return current + 1
+          return { key: sourceKey, index: currentIndex + 1 }
         })
       }}
     />

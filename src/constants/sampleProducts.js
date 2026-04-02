@@ -7,7 +7,7 @@ export const SAMPLE_PRODUCTS = [
     price: 899,
     quantity: 12,
     lowStockThreshold: 4,
-    image: 'https://loremflickr.com/800/600/iphone,mobile',
+    image: 'https://source.unsplash.com/800x600/?iphone,15,apple,phone',
     createdAt: '2026-01-01T08:00:00.000Z',
   },
   {
@@ -18,7 +18,7 @@ export const SAMPLE_PRODUCTS = [
     price: 799,
     quantity: 3,
     lowStockThreshold: 5,
-    image: 'https://loremflickr.com/800/600/samsung,mobile',
+    image: 'https://source.unsplash.com/800x600/?samsung,galaxy,phone',
     createdAt: '2026-01-02T10:30:00.000Z',
   },
   {
@@ -29,7 +29,7 @@ export const SAMPLE_PRODUCTS = [
     price: 249,
     quantity: 25,
     lowStockThreshold: 6,
-    image: 'https://loremflickr.com/800/600/airpods,earbuds',
+    image: 'https://source.unsplash.com/800x600/?airpods,earbuds,apple',
     createdAt: '2026-01-03T15:45:00.000Z',
   },
   {
@@ -40,7 +40,7 @@ export const SAMPLE_PRODUCTS = [
     price: 699,
     quantity: 8,
     lowStockThreshold: 3,
-    image: 'https://loremflickr.com/800/600/oneplus,mobile',
+    image: 'https://source.unsplash.com/800x600/?oneplus,phone',
     createdAt: '2026-01-04T09:15:00.000Z',
   },
   {
@@ -51,7 +51,7 @@ export const SAMPLE_PRODUCTS = [
     price: 849,
     quantity: 6,
     lowStockThreshold: 3,
-    image: 'https://loremflickr.com/800/600/google,pixel',
+    image: 'https://source.unsplash.com/800x600/?google,pixel,phone',
     createdAt: '2026-01-05T12:10:00.000Z',
   },
   {
@@ -62,7 +62,7 @@ export const SAMPLE_PRODUCTS = [
     price: 149,
     quantity: 18,
     lowStockThreshold: 4,
-    image: 'https://loremflickr.com/800/600/smartwatch,watch',
+    image: 'https://source.unsplash.com/800x600/?smartwatch,watch',
     createdAt: '2026-01-06T13:40:00.000Z',
   },
   {
@@ -73,7 +73,7 @@ export const SAMPLE_PRODUCTS = [
     price: 89,
     quantity: 20,
     lowStockThreshold: 5,
-    image: 'https://loremflickr.com/800/600/earbuds,headphones',
+    image: 'https://source.unsplash.com/800x600/?earbuds,headphones,realme',
     createdAt: '2026-01-07T08:45:00.000Z',
   },
   {
@@ -84,7 +84,7 @@ export const SAMPLE_PRODUCTS = [
     price: 129,
     quantity: 10,
     lowStockThreshold: 4,
-    image: 'https://loremflickr.com/800/600/speaker,audio',
+    image: 'https://source.unsplash.com/800x600/?jbl,speaker,audio',
     createdAt: '2026-01-08T11:05:00.000Z',
   },
   {
@@ -95,7 +95,7 @@ export const SAMPLE_PRODUCTS = [
     price: 99,
     quantity: 14,
     lowStockThreshold: 3,
-    image: 'https://loremflickr.com/800/600/mouse,computer',
+    image: 'https://source.unsplash.com/800x600/?logitech,mouse,computer',
     createdAt: '2026-01-09T17:20:00.000Z',
   },
   {
@@ -106,7 +106,7 @@ export const SAMPLE_PRODUCTS = [
     price: 449,
     quantity: 5,
     lowStockThreshold: 2,
-    image: 'https://loremflickr.com/800/600/monitor,display',
+    image: 'https://source.unsplash.com/800x600/?monitor,dell,display',
     createdAt: '2026-01-10T16:00:00.000Z',
   },
 ]

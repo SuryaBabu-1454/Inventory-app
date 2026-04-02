@@ -81,7 +81,7 @@ export function ProductProvider({ children }) {
     try {
       const payloadWithImage = {
         ...rawInput,
-        image: rawInput?.image?.trim() || buildAutoProductImageUrl(rawInput?.name),
+        image: rawInput?.image?.trim() || buildAutoProductImageUrl(rawInput?.name, rawInput?.category),
       }
       const validation = validateProductInput(payloadWithImage)
 
@@ -116,7 +116,7 @@ export function ProductProvider({ children }) {
     try {
       const payloadWithImage = {
         ...rawInput,
-        image: rawInput?.image?.trim() || buildAutoProductImageUrl(rawInput?.name),
+        image: rawInput?.image?.trim() || buildAutoProductImageUrl(rawInput?.name, rawInput?.category),
       }
       const validation = validateProductInput(payloadWithImage)
       if (!validation.isValid) {
@@ -252,7 +252,7 @@ export function ProductProvider({ children }) {
               Number.isInteger(product.lowStockThreshold) && product.lowStockThreshold >= 0
                 ? product.lowStockThreshold
                 : 5,
-            image: product.image || buildAutoProductImageUrl(product.name),
+            image: product.image || buildAutoProductImageUrl(product.name, product.category),
           }))
         : []
       dispatch({ type: productActions.replaceAll, payload: normalized })
